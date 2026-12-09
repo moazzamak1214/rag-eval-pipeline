@@ -1,0 +1,5 @@
+# Overfitting and Regularisation
+
+Overfitting happens when a model learns the noise and quirks of its training data instead of the underlying pattern. An overfit model scores very well on the training set but poorly on new, unseen data. Common warning signs are a large gap between training and validation accuracy, and validation loss that starts rising while training loss keeps falling.
+Underfitting is the opposite problem: the model is too simple to capture the pattern, so it performs poorly on both training and validation data.
+Regularisation reduces overfitting by discouraging overly complex models. L2 regularisation (weight decay) penalises large weights, while L1 regularisation pushes many weights to exactly zero and so performs feature selection. Dropout randomly disables neurons during training so the network cannot rely on any single unit. Early stopping halts training when validation loss stops improving. Collecting more training data and using data augmentation also help a model generalise.

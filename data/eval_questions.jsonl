@@ -1,0 +1,28 @@
+{"id": "q01", "question": "What is overfitting?", "relevant_docs": ["overfitting"], "reference": "Overfitting happens when a model learns the noise of its training data and performs poorly on unseen data."}
+{"id": "q02", "question": "How does dropout help a neural network generalise?", "relevant_docs": ["overfitting"], "reference": "Dropout randomly disables neurons during training so the network cannot rely on any single unit."}
+{"id": "q03", "question": "What is the difference between L1 and L2 regularisation?", "relevant_docs": ["overfitting"], "reference": "L2 penalises large weights while L1 pushes many weights to exactly zero, performing feature selection."}
+{"id": "q04", "question": "What is the validation set used for?", "relevant_docs": ["cross_validation"], "reference": "The validation set is used to tune hyperparameters and choose between models."}
+{"id": "q05", "question": "How does k-fold cross-validation work?", "relevant_docs": ["cross_validation"], "reference": "It trains on k minus 1 folds and validates on the remaining fold, repeating for every fold and averaging the scores."}
+{"id": "q06", "question": "How can I make sure the same patient never appears in both training and test data?", "relevant_docs": ["cross_validation", "data_leakage"], "reference": "Use group k-fold or a patient-level split that keeps all records of one patient on the same side."}
+{"id": "q07", "question": "Why might a medical classifier report 100 percent accuracy?", "relevant_docs": ["data_leakage"], "reference": "Usually data leakage, such as duplicate records appearing in both training and test sets."}
+{"id": "q08", "question": "Why should duplicate rows be removed before splitting a dataset?", "relevant_docs": ["data_leakage"], "reference": "Duplicates in both training and test sets let the model memorise rows and inflate the test score."}
+{"id": "q09", "question": "What is recall?", "relevant_docs": ["classification_metrics"], "reference": "Recall is true positives divided by true positives plus false negatives."}
+{"id": "q10", "question": "Why can accuracy be misleading on imbalanced data?", "relevant_docs": ["classification_metrics"], "reference": "A model that always predicts the majority class can reach high accuracy while being useless."}
+{"id": "q11", "question": "What does an AUC of 0.5 mean?", "relevant_docs": ["roc_auc"], "reference": "An AUC of 0.5 means the classifier ranks examples randomly."}
+{"id": "q12", "question": "What does the ROC curve plot?", "relevant_docs": ["roc_auc"], "reference": "It plots the true positive rate against the false positive rate as the threshold varies."}
+{"id": "q13", "question": "How are attention weights computed in a transformer?", "relevant_docs": ["transformers"], "reference": "From the scaled dot product of queries with keys followed by a softmax."}
+{"id": "q14", "question": "Why do transformers need positional encodings?", "relevant_docs": ["transformers"], "reference": "Because attention itself ignores word order."}
+{"id": "q15", "question": "What is byte-pair encoding?", "relevant_docs": ["tokenization_embeddings"], "reference": "A subword tokenisation method that breaks rare words into frequent pieces."}
+{"id": "q16", "question": "Can semantic search match a paraphrase that shares no words with the query?", "relevant_docs": ["tokenization_embeddings"], "reference": "Yes, dense retrieval with sentence embeddings can match paraphrases that share no words, unlike BM25."}
+{"id": "q17", "question": "Why use retrieval-augmented generation instead of retraining a model?", "relevant_docs": ["rag"], "reference": "RAG lets a model use private or up-to-date documents without retraining and makes answers verifiable."}
+{"id": "q18", "question": "How should a RAG system be evaluated?", "relevant_docs": ["rag"], "reference": "In two parts: retrieval quality such as recall at k, and answer quality such as groundedness."}
+{"id": "q19", "question": "Why do language models make up facts?", "relevant_docs": ["hallucination"], "reference": "They are trained to produce plausible continuations of text, not to verify facts."}
+{"id": "q20", "question": "What is position bias in model-graded evaluation?", "relevant_docs": ["llm_as_judge"], "reference": "The judge tends to prefer whichever answer is shown first."}
+{"id": "q21", "question": "How can you check whether an automated grader agrees with people?", "relevant_docs": ["llm_as_judge"], "reference": "Measure agreement with human ratings on a sample using Cohen's kappa."}
+{"id": "q22", "question": "What are the three stages of RLHF?", "relevant_docs": ["rlhf"], "reference": "Supervised fine-tuning, training a reward model on human preferences, and optimising the model against the reward model with PPO."}
+{"id": "q23", "question": "How is DPO different from PPO-based RLHF?", "relevant_docs": ["rlhf"], "reference": "DPO learns from preference pairs without training a separate reward model."}
+{"id": "q24", "question": "What temperature setting makes generation reproducible?", "relevant_docs": ["sampling_temperature"], "reference": "A temperature of 0."}
+{"id": "q25", "question": "What is nucleus sampling?", "relevant_docs": ["sampling_temperature"], "reference": "Top-p sampling restricts the choice to the smallest set of tokens whose cumulative probability exceeds p."}
+{"id": "q26", "question": "What is the capital city of Australia?", "relevant_docs": [], "reference": ""}
+{"id": "q27", "question": "How many moons does Jupiter have?", "relevant_docs": [], "reference": ""}
+{"id": "q28", "question": "Who won the football world cup in 2018?", "relevant_docs": [], "reference": ""}
